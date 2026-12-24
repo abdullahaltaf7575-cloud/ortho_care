@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrthoCare — Fracture Care | Dr. Sadaqat Ali</title>
+  <meta name="description" content="Understand where arm fractures happen and how doctors assess them, and what the type of break means.">
+  <meta name="theme-color" content="#d8eee7">
+  <link rel="icon" href="assets/img/logo-run-man.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/fluid.css">
+</head>
+<body>
+  <main class="page p-treatment p-fracture" aria-label="Fracture Care">
+    <div class="surface" aria-hidden="true"></div>
+
+    <div class="brand" aria-label="OrthoCare">
+      <img class="brand__logo" src="assets/img/logo-run-man.png" width="30" height="30" alt="">
+      <span class="brand__name">OrthoCare</span>
+    </div>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="about.html">About Doctor</a>
+      <a class="nav__link" href="cases.html">Patient Cases</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+      <button class="nav__theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+</nav>
+
+    <header class="hero" aria-labelledby="treatment-title">
+      <div class="badge">
+        <img class="badge__icon" src="assets/img/icon-pulse.png" alt="">
+        <span class="badge__label">ORTHOPEDIC CARE</span>
+      </div>
+      <h1 class="hero__title" id="treatment-title">Fracture Care</h1>
+      <p class="hero__lead">Understand where arm fractures happen and how doctors assess them.</p>
+    </header>
+
+    <nav class="tabs" aria-label="Treatments">
+      <a class="tab" href="knee-treatment.html">Knee Treatment</a>
+      <a class="tab" href="spine-treatment.html">Spine Treatment</a>
+      <a class="tab is-active" href="fracture-care.html" aria-current="page">Fracture Care</a>
+    </nav>
+
+    <section class="guide" aria-labelledby="guide-title">
+      <h2 class="guide__title" id="guide-title">Where can an arm break?</h2>
+      <span class="guide__eyebrow">PATIENT GUIDE</span>
+
+      <div class="topics">
+        <article class="topic">
+          <h3 class="topic__title">Upper arm</h3>
+          <p class="topic__body">A fracture of the humerus can occur after a fall or a direct blow.</p>
+        </article>
+        <article class="topic">
+          <h3 class="topic__title">Forearm</h3>
+          <p class="topic__body">A fall or impact can break the radius, the ulna, or both.</p>
+        </article>
+        <article class="topic">
+          <h3 class="topic__title">Wrist</h3>
+          <p class="topic__body">Landing on an outstretched hand can break the end of the radius near the wrist.</p>
+        </article>
+      </div>
+
+      <div class="info-box">
+        <h3 class="info-box__title">What does the type of break mean?</h3>
+        <p class="info-box__body">A fracture can be displaced (the pieces are out of alignment) or open (a wound connects to the break). An open fracture needs emergency care.</p>
+      </div>
+
+      <!-- @begin:guides -->
+      <!-- @end:guides -->
+    </section>
+
+    <aside class="care-foot" aria-label="Questions about your care">
+      <p class="care-foot__title">Questions about your care?</p>
+      <p class="care-foot__note">This guide is for general information, not a diagnosis.</p>
+      <a class="btn care-foot__cta" href="contact.html">Contact clinic&nbsp; →</a>
+    </aside>
+  </main>
+
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

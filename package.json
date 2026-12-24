@@ -1,0 +1,17 @@
+﻿{
+  "name": "dr-sadaqat-ali-ortho",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Dr. Sadaqat Ali - Orthopedic Surgeon website with a server-protected admin dashboard.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "set-admin": "node scripts/set-admin.mjs",
+    "test": "node tests/e2e.mjs"
+  },
+  "engines": { "node": ">=22.5.0" },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

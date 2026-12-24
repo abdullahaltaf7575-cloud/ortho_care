@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Login — Dr. Sadaqat Ali</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#d8eee7">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body class="auth-body">
+  <div class="auth">
+    <aside class="auth__brand" aria-label="About this area">
+      <span class="auth__brand-chip">
+        <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M7.5 10V7.5a4.5 4.5 0 0 1 9 0V10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="10" rx="2.6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+        Secure area
+      </span>
+      <div>
+        <p class="auth__logo">Dr. Sadaqat Ali</p>
+        <p class="auth__tagline">Orthopedic Surgeon &middot; Admin Dashboard</p>
+        <p class="auth__brand-text">A private workspace for the clinic team to publish treatment guides, patient cases and stories, and keep the clinic contact details up to date.</p>
+        <ul class="auth__list">
+          <li>Content is saved to the server&rsquo;s own database.</li>
+          <li>Drafts stay hidden until you choose to publish.</li>
+          <li>Only your own account sign-in unlocks this area.</li>
+        </ul>
+      </div>
+      <p class="auth__brand-foot">Patient content management &middot; Local server</p>
+    </aside>
+
+    <main class="auth__panel">
+      <a class="auth__back" href="/">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Back to website
+      </a>
+
+      <div class="auth__heading">
+        <span class="auth__lock" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M7.5 10V7.5a4.5 4.5 0 0 1 9 0V10" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="10" rx="2.8" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="15" r="1.6" fill="currentColor"/></svg>
+        </span>
+        <h1>Admin Login</h1>
+        <p>Sign in with your administrator account to manage the website content.</p>
+      </div>
+
+      <div class="auth-alert" id="login-alert" role="alert" hidden>
+        <span id="login-alert-text"></span>
+      </div>
+
+      <form class="auth__form" id="login-form" novalidate autocomplete="on">
+        <div class="auth-field">
+          <label for="login-username">Username</label>
+          <input id="login-username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" placeholder="Your admin username" required>
+          <p class="derr" id="login-username-error" hidden></p>
+        </div>
+        <div class="auth-field">
+          <label for="login-password">Password</label>
+          <div class="auth-password">
+            <input id="login-password" name="password" type="password" autocomplete="current-password" maxlength="200" placeholder="Your password" required>
+            <button class="auth-eye" id="login-toggle" type="button" aria-pressed="false" aria-label="Show password">Show</button>
+          </div>
+          <p class="derr" id="login-password-error" hidden></p>
+        </div>
+        <button class="btn auth-submit" id="login-submit" type="submit">Sign in</button>
+      </form>
+
+      <p class="auth__foot">Your session is kept in a protected cookie and ends automatically after 8 hours or when you sign out.</p>
+    </main>
+  </div>
+
+  <script src="/assets/js/login.js" defer></script>
+</body>
+</html>

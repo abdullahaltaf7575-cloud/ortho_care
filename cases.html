@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrthoCare — Patient Cases | Dr. Sadaqat Ali</title>
+  <meta name="description" content="Explore patient case studies and recovery stories from Dr. Sadaqat Ali's orthopedic practice.">
+  <meta name="theme-color" content="#d8eee7">
+  <link rel="icon" href="assets/img/logo-run-man.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/fluid.css">
+</head>
+<body>
+  <main class="page p-cases" aria-label="Patient Cases">
+    <div class="surface" aria-hidden="true"></div>
+
+    <div class="brand" aria-label="OrthoCare">
+      <img class="brand__logo" src="assets/img/logo-run-man.png" width="30" height="30" alt="">
+      <span class="brand__name">OrthoCare</span>
+    </div>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="about.html">About Doctor</a>
+      <a class="nav__link is-current" href="cases.html" aria-current="page">Patient Cases</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+      <button class="nav__theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+</nav>
+
+    <header class="hero" aria-labelledby="cases-title">
+      <div class="badge badge--cases">
+        <img class="badge__icon" src="assets/img/icon-pulse.png" alt="">
+        <span class="badge__label">ORTHOPEDIC CARE</span>
+      </div>
+      <h1 class="hero__title" id="cases-title">Patient Cases</h1>
+      <p class="hero__lead">Explore patient case studies and recovery stories.</p>
+    </header>
+
+    <section class="cases" aria-labelledby="case-studies-title">
+      <h2 class="cases-heading" id="case-studies-title">Case studies</h2>
+      <!-- @begin:cases -->
+      <div class="empty-state" role="status">
+        <p class="empty-state__title">No case studies yet</p>
+        <p class="empty-state__text">Patient case studies will appear here once added.</p>
+      </div>
+      <!-- @end:cases -->
+    </section>
+
+    <aside class="care-banner" aria-label="Your health, our priority">
+      <div class="care-banner__panel">
+        <img class="care-banner__icon" src="assets/img/icon-doctor.png" alt="">
+        <p class="care-banner__title">Your Health, Our Priority</p>
+        <p class="care-banner__text">Orthopedic care with Dr. Sadaqat Ali.</p>
+      </div>
+    </aside>
+  </main>
+
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

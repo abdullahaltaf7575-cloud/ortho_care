@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard — Dr. Sadaqat Ali</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#d8eee7">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body class="dash-body">
+  <div class="dash">
+    <!-- ============================== Sidebar ============================== -->
+    <aside class="dash-side" id="dash-side" aria-label="Dashboard navigation">
+      <div class="dash-brand">
+        <span class="dash-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" focusable="false"><path d="M12 4.5v15M4.5 12h15" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+        </span>
+        <div>
+          <p class="dash-brand__name">Dr. Sadaqat Ali</p>
+          <p class="dash-brand__role">Admin Dashboard</p>
+        </div>
+      </div>
+
+      <nav class="dash-nav" aria-label="Sections">
+        <p class="dash-nav__label">Workspace</p>
+        <a class="dash-nav__link is-active" href="#overview" data-section="overview" aria-current="page">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Overview</span>
+        </a>
+
+        <p class="dash-nav__label">Website content</p>
+        <a class="dash-nav__link" href="#guides" data-section="guides">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M5 4.5h9.5A2.5 2.5 0 0 1 17 7v12.5H7.5A2.5 2.5 0 0 1 5 17V4.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M17 7h1.5A1.5 1.5 0 0 1 20 8.5v11H7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 8.5h5M8.5 12h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Treatment Guides</span>
+          <span class="dash-nav__count" data-count="guides">0</span>
+        </a>
+        <a class="dash-nav__link" href="#cases" data-section="cases">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><rect x="3.5" y="6.5" width="17" height="13" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 6.5V5.2A1.7 1.7 0 0 1 10.2 3.5h3.6a1.7 1.7 0 0 1 1.7 1.7v1.3M12 11v4M10 13h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Patient Cases</span>
+          <span class="dash-nav__count" data-count="cases">0</span>
+        </a>
+        <a class="dash-nav__link" href="#stories" data-section="stories">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M4 5.5h16v11H9.5L5.5 19.5v-3H4v-11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Patient Stories</span>
+          <span class="dash-nav__count" data-count="stories">0</span>
+        </a>
+        <a class="dash-nav__link" href="#reviews" data-section="reviews">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M4 5.5h16v10H9.5L5.5 18.5v-3H4v-10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 9h7M8.5 12h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Patient Reviews</span>
+          <span class="dash-nav__count" data-count="reviews">0</span>
+        </a>
+        <a class="dash-nav__link" href="#clinic" data-section="clinic">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M6.6 3.8h3l1.4 4-2 1.5a12.5 12.5 0 0 0 5.7 5.7l1.5-2 4 1.4v3a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 6a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Clinic Info</span>
+        </a>
+        <a class="dash-nav__link" href="#about" data-section="about">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>About Doctor</span>
+        </a>
+      </nav>
+
+      <div class="dash-side__foot">
+        <a class="dash-view-site" href="/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M13.5 5.5H18.5V10.5M18.2 5.8 11 13M9.5 6.5h-4A1.5 1.5 0 0 0 4 8v10a1.5 1.5 0 0 0 1.5 1.5h10A1.5 1.5 0 0 0 17 18v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          View public site
+        </a>
+        <div class="dash-user">
+          <span class="dash-user__avatar" id="admin-avatar" aria-hidden="true">A</span>
+          <div class="dash-user__meta">
+            <span class="dash-user__label">Signed in as</span>
+            <span class="dash-user__name" id="side-username">&hellip;</span>
+          </div>
+        </div>
+        <button class="dash-logout js-logout" type="button">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10 4.5H6.5A1.5 1.5 0 0 0 5 6v12a1.5 1.5 0 0 0 1.5 1.5H10M15 8l4 4-4 4M19 12H9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Log out
+        </button>
+      </div>
+    </aside>
+
+    <!-- ================================ Main ================================ -->
+    <div class="dash-main">
+      <header class="dash-top">
+        <button class="dash-menu" id="dash-menu" type="button" aria-label="Open dashboard navigation" aria-controls="dash-side" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false"><path d="M4.5 7h15M4.5 12h15M4.5 17h15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+        </button>
+        <div class="dash-top__heading">
+          <p class="dash-top__eyebrow">Admin Dashboard</p>
+          <h1 class="dash-top__title" id="dash-title">Overview</h1>
+        </div>
+        <div class="dash-top__actions">
+          <a class="dash-top__site btn" href="/" target="_blank" rel="noopener">View site</a>
+          <button class="dash-top__logout btn js-logout" type="button">Log out</button>
+        </div>
+      </header>
+
+      <div class="dash-content">
+
+        <!-- ============================== OVERVIEW ============================ -->
+        <section class="dash-panel" id="panel-overview" data-panel="overview" aria-labelledby="overview-title">
+          <div class="overview-hero">
+            <div class="overview-hero__text">
+              <h2 class="overview-hero__title" id="overview-title">Welcome back, <span id="overview-name">Doctor</span>.</h2>
+              <p class="overview-hero__desc">Manage everything visitors see on the website. Published items go live immediately; drafts stay private until you publish them.</p>
+            </div>
+            <div class="overview-hero__actions">
+              <button class="btn btn--ghost btn--sm" type="button" data-goto="guides" data-new="guides">+ New guide</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-goto="cases" data-new="cases">+ New case</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-goto="stories" data-new="stories">+ New story</button>
+            </div>
+          </div>
+
+          <div class="stats" aria-label="Content summary">
+            <article class="stat-card">
+              <div class="stat-card__head">
+                <h3 class="stat-card__label">Treatment guides</h3>
+                <span class="stat-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" focusable="false"><path d="M5 4.5h9.5A2.5 2.5 0 0 1 17 7v12.5H7.5A2.5 2.5 0 0 1 5 17V4.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M17 7h1.5A1.5 1.5 0 0 1 20 8.5v11H7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <p class="stat-card__value" id="stat-guides">0</p>
+              <p class="stat-card__meta" id="stat-guides-meta">0 published &middot; 0 drafts</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__head">
+                <h3 class="stat-card__label">Patient cases</h3>
+                <span class="stat-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" focusable="false"><rect x="3.5" y="6.5" width="17" height="13" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v4M10 13h4M8.5 6.5V5.2A1.7 1.7 0 0 1 10.2 3.5h3.6a1.7 1.7 0 0 1 1.7 1.7v1.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+              </div>
+              <p class="stat-card__value" id="stat-cases">0</p>
+              <p class="stat-card__meta" id="stat-cases-meta">0 published &middot; 0 drafts</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__head">
+                <h3 class="stat-card__label">Patient stories</h3>
+                <span class="stat-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" focusable="false"><path d="M4 5.5h16v11H9.5L5.5 19.5v-3H4v-11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+              </div>
+              <p class="stat-card__value" id="stat-stories">0</p>
+              <p class="stat-card__meta" id="stat-stories-meta">0 published &middot; 0 drafts</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__head">
+                <h3 class="stat-card__label">Patient reviews</h3>
+                <span class="stat-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" focusable="false"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <p class="stat-card__value" id="stat-reviews">0</p>
+              <p class="stat-card__meta" id="stat-reviews-meta">0 submitted &middot; shown on Home</p>
+            </article>
+          </div>
+
+          <div class="overview-grid">
+            <article class="info-card">
+              <h3 class="info-card__title">How publishing works</h3>
+              <p class="info-card__text">Treatment guides appear on the matching treatment page (Knee, Spine or Fracture Care). Patient cases appear on the Patient Cases page, and patient stories appear in the Patients Stories section of the Home page. Patient cases and stories can optionally carry an image.</p>
+              <p class="info-card__text">Items saved as a <strong>draft</strong> are only visible here. Use <strong>Publish</strong> to make an item live, or <strong>Save draft</strong> to take it back offline. Changes show on the public site as soon as you save.</p>
+              <div class="quick-actions">
+                <button class="btn btn--ghost" type="button" data-goto="guides">Manage guides</button>
+                <button class="btn btn--ghost" type="button" data-goto="cases">Manage cases</button>
+                <button class="btn btn--ghost" type="button" data-goto="stories">Manage stories</button>
+              </div>
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">Clinic information</h3>
+              <p class="info-card__text">Clinic phone number on the Contact page:</p>
+              <p class="info-card__text"><strong id="overview-phone">Clinic phone number to be added</strong></p>
+              <p class="info-card__text">Reviews submitted through the &ldquo;Leave a review&rdquo; form on the Contact page are saved on the server and appear below Patients Stories on the Home page.</p>
+              <div class="quick-actions">
+                <button class="btn btn--ghost" type="button" data-goto="clinic">Edit clinic info</button>
+                <button class="btn btn--ghost" type="button" data-goto="reviews">Manage reviews</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- =========================== TREATMENT GUIDES ====================== -->
+        <section class="dash-panel" id="panel-guides" data-panel="guides" aria-labelledby="guides-heading" hidden>
+          <div class="panel-head">
+            <div class="panel-head__text">
+              <h2 class="panel-head__title" id="guides-heading">Treatment Guides</h2>
+              <p class="panel-head__desc">Articles for the Knee Treatment, Spine Treatment and Fracture Care pages. Drafts are hidden from visitors until published.</p>
+            </div>
+            <div class="panel-head__actions">
+              <button class="btn" id="guide-new" type="button">+ Add guide</button>
+            </div>
+          </div>
+
+          <div class="work-grid">
+            <div class="card" id="guide-editor-card">
+              <div class="editor-head">
+                <h3 class="card__title" id="guide-editor-title">New treatment guide</h3>
+                <span class="dash-pill" id="guide-pill">Draft</span>
+              </div>
+              <form id="guide-form" novalidate>
+                <div class="dfield">
+                  <label class="dlabel" for="guide-page">Treatment page</label>
+                  <div class="dselect">
+                    <select class="dcontrol" id="guide-page" name="page">
+                      <option value="knee">Knee Treatment</option>
+                      <option value="spine">Spine Treatment</option>
+                      <option value="fracture">Fracture Care</option>
+                    </select>
+                    <span class="dselect__caret" aria-hidden="true"></span>
+                  </div>
+                  <p class="derr" id="guide-page-error" hidden></p>
+                </div>
+                <div class="dfield">
+                  <label class="dlabel" for="guide-title">Article title</label>
+                  <input class="dcontrol" id="guide-title" name="title" type="text" maxlength="120" placeholder="e.g. Understanding knee osteoarthritis" autocomplete="off">
+                  <p class="derr" id="guide-title-error" hidden></p>
+                </div>
+                <div class="dfield">
+                  <label class="dlabel" for="guide-summary">Short summary</label>
+                  <input class="dcontrol" id="guide-summary" name="summary" type="text" maxlength="240" placeholder="One or two lines shown under the title" autocomplete="off">
+                  <p class="derr" id="guide-summary-error" hidden></p>
+                </div>
+                <div class="dfield">
+                  <label class="dlabel" for="guide-body">Article body</label>
+                  <textarea class="dcontrol" id="guide-body" name="body" rows="7" maxlength="4000" placeholder="Write the patient-friendly guidance text here. Line breaks are kept on the website."></textarea>
+                  <p class="derr" id="guide-body-error" hidden></p>
+                </div>
+
+                <div class="pub-box" aria-live="polite">
+                  <p class="pub-box__title">Publishes to</p>
+                  <p class="pub-box__label">PUBLIC PAGE</p>
+                  <p class="pub-box__page" id="guide-pub-page">Knee Treatment page</p>
+                  <p class="pub-box__note">Published guides appear in the guides section of that page. A draft stays visible only in this dashboard.</p>
+                </div>
+
+                <p class="editor-status" id="guide-status" role="status" aria-live="polite"></p>
+
+                <div class="editor-actions">
+                  <button class="btn btn--ghost" id="guide-save-draft" type="button">Save draft</button>
+                  <button class="btn" id="guide-primary" type="submit">Publish article</button>
+                  <span class="editor-actions__spacer"></span>
+                  <button class="btn btn--ghost" id="guide-cancel" type="button" hidden>Cancel edit</button>
+                </div>
+                <p class="editor-helper">Saving stores the guide on the server right away.</p>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card__head">
+                <h3 class="card__title">All guides</h3>
+                <p class="card__sub" id="guide-count">&nbsp;</p>
+              </div>
+              <div class="chip-row" role="group" aria-label="Filter guides by page">
+                <button class="chip is-active" type="button" data-guide-filter="all" aria-pressed="true">All pages</button>
+                <button class="chip" type="button" data-guide-filter="knee" aria-pressed="false">Knee</button>
+                <button class="chip" type="button" data-guide-filter="spine" aria-pressed="false">Spine</button>
+                <button class="chip" type="button" data-guide-filter="fracture" aria-pressed="false">Fracture</button>
+              </div>
+              <ul class="content-list" id="guide-list" aria-live="polite">
+                <li class="list-empty">Loading treatment guides&hellip;</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================= PATIENT CASES ======================= -->
+        <section class="dash-panel" id="panel-cases" data-panel="cases" aria-labelledby="cases-heading" hidden>
+          <div class="panel-head">
+            <div class="panel-head__text">
+              <h2 class="panel-head__title" id="cases-heading">Patient Cases</h2>
+              <p class="panel-head__desc">Case studies shown on the Patient Cases page. Each card shows the case title and its short summary. An optional image can be attached to a case. Click a card to read the full content.</p>
+            </div>
+            <div class="panel-head__actions">
+              <button class="btn" id="case-new" type="button">+ Add case</button>
+            </div>
+          </div>
+
+          <div class="work-grid">
+            <div class="card" id="case-editor-card">
+              <div class="editor-head">
+                <h3 class="card__title" id="case-editor-title">New patient case</h3>
+                <span class="dash-pill" id="case-pill">Draft</span>
+              </div>
+              <form id="case-form" novalidate>
+                <div class="dfield">
+                  <label class="dlabel" for="case-title">Case title</label>
+                  <input class="dcontrol" id="case-title" name="title" type="text" maxlength="120" placeholder="e.g. Rapid recovery after knee replacement" autocomplete="off">
+                  <p class="derr" id="case-title-error" hidden></p>
+                </div>
+                <div class="dfield">
+                  <label class="dlabel" for="case-summary">Short summary</label>
+                  <textarea class="dcontrol" id="case-summary" name="summary" rows="5" maxlength="240" placeholder="A short description of the patient&rsquo;s problem, treatment and outcome."></textarea>
+                  <p class="derr" id="case-summary-error" hidden></p>
+                </div>
+                <div class="dfield">
+                  <label class="dlabel" for="case-image">Image (optional)</label>
+                  <input class="dcontrol" id="case-image" type="file" accept="image/*">
+                  <p class="derr" id="case-image-error" hidden></p>
+                </div>
+                <div id="case-image-preview" hidden>
+                  <label class="dlabel">Current image</label>
+                  <img id="case-image-preview-img" class="editor-image" src="" alt="Case image">
+                </div>
+
+                <div class="pub-box">
+                  <p class="pub-box__title">Publishes to</p>
+                  <p class="pub-box__label">PUBLIC PAGE</p>
+                  <p class="pub-box__page">Patient Cases page</p>
+                  <p class="pub-box__note">Published cases appear as cards on the Patient Cases page. If no cases are published, the page shows a friendly empty note.</p>
+                </div>
+
+                <p class="editor-status" id="case-status" role="status" aria-live="polite"></p>
+
+                <div class="editor-actions">
+                  <button class="btn btn--ghost" id="case-save-draft" type="button">Save draft</button>
+                  <button class="btn" id="case-primary" type="submit">Publish case</button>
+                  <span class="editor-actions__spacer"></span>
+                  <button class="btn btn--ghost" id="case-cancel" type="button" hidden>Cancel edit</button>
+                </div>
+                <p class="editor-helper">Saving stores the case on the server right away.</p>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card__head">
+                <h3 class="card__title">All patient cases</h3>
+                <p class="card__sub" id="case-count">&nbsp;</p>
+              </div>
+              <ul class="content-list" id="case-list" aria-live="polite">
+                <li class="list-empty">Loading patient cases&hellip;</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================ PATIENT STORIES ====================== -->
+        <section class="dash-panel" id="panel-stories" data-panel="stories" aria-labelledby="stories-heading" hidden>
+          <div class="panel-head">
+            <div class="panel-head__text">
+              <h2 class="panel-head__title" id="stories-heading">Patient Stories</h2>
+              <p class="panel-head__desc">Stories shown in the Patients Stories section on the Home page. An optional image can be attached to a story. Click a card to read the full content.</p>
+            </div>
+            <div class="panel-head__actions">
+              <button class="btn" id="story-new" type="button">+ Add story</button>
+            </div>
+          </div>
+
+          <div class="work-grid">
+            <div class="card" id="story-editor-card">
+              <div class="editor-head">
+                <h3 class="card__title" id="story-editor-title">New patient story</h3>
+                <span class="dash-pill" id="story-pill">Draft</span>
+              </div>
+              <form id="story-form" novalidate>
+                <div class="dfield">
+                  <label class="dlabel" for="story-title">Story title</label>
+                  <input class="dcontrol" id="story-title" name="title" type="text" maxlength="120" placeholder="e.g. Back on the football pitch" autocomplete="off">
+                  <p class="derr" id="story-title-error" hidden></p>
+                </div>
+                <div class="dfield">
+                  <label class="dlabel" for="story-body">Story text</label>
+                  <textarea class="dcontrol" id="story-body" name="body" rows="7" maxlength="4000" placeholder="Share the patient&rsquo;s experience in their own words or as a short summary."></textarea>
+                  <p class="derr" id="story-body-error" hidden></p>
+                </div>
+                <div class="dfield">
+                  <label class="dlabel" for="story-image">Image (optional)</label>
+                  <input class="dcontrol" id="story-image" type="file" accept="image/*">
+                  <p class="derr" id="story-image-error" hidden></p>
+                </div>
+                <div id="story-image-preview" hidden>
+                  <label class="dlabel">Current image</label>
+                  <img id="story-image-preview-img" class="editor-image" src="" alt="Story image">
+                </div>
+
+                <div class="pub-box">
+                  <p class="pub-box__title">Publishes to</p>
+                  <p class="pub-box__label">PUBLIC PAGE</p>
+                  <p class="pub-box__page">Home page &mdash; Patients Stories</p>
+                  <p class="pub-box__note">Published stories appear as cards in the Patients Stories section of the Home page. Drafts are never shown to visitors.</p>
+                </div>
+
+                <p class="editor-status" id="story-status" role="status" aria-live="polite"></p>
+
+                <div class="editor-actions">
+                  <button class="btn btn--ghost" id="story-save-draft" type="button">Save draft</button>
+                  <button class="btn" id="story-primary" type="submit">Publish story</button>
+                  <span class="editor-actions__spacer"></span>
+                  <button class="btn btn--ghost" id="story-cancel" type="button" hidden>Cancel edit</button>
+                </div>
+                <p class="editor-helper">Saving stores the story on the server right away.</p>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card__head">
+                <h3 class="card__title">All patient stories</h3>
+                <p class="card__sub" id="story-count">&nbsp;</p>
+              </div>
+              <ul class="content-list" id="story-list" aria-live="polite">
+                <li class="list-empty">Loading patient stories&hellip;</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================ PATIENT REVIEWS ====================== -->
+        <section class="dash-panel" id="panel-reviews" data-panel="reviews" aria-labelledby="reviews-heading" hidden>
+          <div class="panel-head">
+            <div class="panel-head__text">
+              <h2 class="panel-head__title" id="reviews-heading">Patient Reviews</h2>
+              <p class="panel-head__desc">Reviews left by visitors on the Contact page. They appear below Patients Stories on the Home page; delete any review here to remove it immediately.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head">
+              <h3 class="card__title">All reviews</h3>
+              <p class="card__sub" id="review-count">&nbsp;</p>
+            </div>
+            <ul class="content-list" id="review-list" aria-live="polite">
+              <li class="list-empty">Loading patient reviews&hellip;</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ============================== CLINIC INFO ======================== -->
+        <section class="dash-panel" id="panel-clinic" data-panel="clinic" aria-labelledby="clinic-heading" hidden>
+          <div class="panel-head">
+            <div class="panel-head__text">
+              <h2 class="panel-head__title" id="clinic-heading">Clinic Info</h2>
+              <p class="panel-head__desc">Contact details shown on the public Contact page.</p>
+            </div>
+          </div>
+
+          <div class="card clinic-card">
+            <div class="editor-head">
+              <h3 class="card__title">Clinic phone number</h3>
+            </div>
+            <form id="clinic-form" novalidate>
+              <div class="dfield">
+                <label class="dlabel" for="clinic-phone">Phone number</label>
+                <input class="dcontrol" id="clinic-phone" name="phone" type="tel" maxlength="40" placeholder="e.g. +92 300 1234567" autocomplete="off">
+                <p class="derr" id="clinic-phone-error" hidden></p>
+              </div>
+              <div class="pub-box">
+                <p class="pub-box__title">Where it appears</p>
+                <p class="pub-box__label">PUBLIC PAGE</p>
+                <p class="pub-box__page">Contact page &mdash; phone card</p>
+                <p class="pub-box__note">Use digits, spaces, +, ( ), - and dots (5&ndash;40 characters). Leave the field empty to show &ldquo;Clinic phone number to be added&rdquo;.</p>
+              </div>
+
+              <p class="editor-status" id="clinic-status" role="status" aria-live="polite"></p>
+
+              <div class="editor-actions">
+                <button class="btn" id="clinic-save" type="submit">Save phone number</button>
+              </div>
+            </form>
+
+            <div class="clinic-preview" aria-live="polite">
+              <p class="clinic-preview__label">Contact page preview</p>
+              <p class="clinic-preview__value" id="clinic-preview-value">Clinic phone number to be added</p>
+            </div>
+          </div>
+
+          <div class="overview-grid">
+            <article class="info-card">
+              <h3 class="info-card__title">Patient reviews</h3>
+              <p class="info-card__text">Reviews sent from the &ldquo;Leave a review&rdquo; form on the Contact page are stored on the server and displayed below Patients Stories on the Home page (visitor email is kept private). You can delete any review from the <strong>Patient Reviews</strong> section.</p>
+              <div class="quick-actions">
+                <button class="btn btn--ghost" type="button" data-goto="reviews">Manage reviews</button>
+              </div>
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">About this area</h3>
+              <p class="info-card__text">This dashboard is protected by server-side authentication. Your administrator account is created on the server with <strong>npm run set-admin</strong>, passwords are stored only as salted scrypt hashes, and the session cookie cannot be read by scripts.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ============================== ABOUT DOCTOR ======================== -->
+        <section class="dash-panel" id="panel-about" data-panel="about" aria-labelledby="about-heading" hidden>
+          <div class="panel-head">
+            <div class="panel-head__text">
+              <h2 class="panel-head__title" id="about-heading">About Doctor</h2>
+              <p class="panel-head__desc">This text appears on the Home page in the About Dr. Sadaqat Ali section.</p>
+            </div>
+          </div>
+
+          <div class="card clinic-card">
+            <div class="editor-head">
+              <h3 class="card__title">About Dr. Sadaqat Ali</h3>
+            </div>
+            <form id="about-form" novalidate>
+              <div class="dfield">
+                <label class="dlabel" for="about-text">About text</label>
+                <textarea class="dcontrol" id="about-text" name="about" rows="10" maxlength="5000" placeholder="Write something about yourself, your qualifications, experience, and approach to patient care."></textarea>
+                <p class="derr" id="about-text-error" hidden></p>
+              </div>
+              <div class="pub-box">
+                <p class="pub-box__title">Where it appears</p>
+                <p class="pub-box__label">PUBLIC PAGE</p>
+                <p class="pub-box__page">Home page &mdash; About Dr. Sadaqat Ali</p>
+                <p class="pub-box__note">This is shown on the Home page below the Patients Stories section. Save to publish immediately.</p>
+              </div>
+
+              <p class="editor-status" id="about-status" role="status" aria-live="polite"></p>
+
+              <div class="editor-actions">
+                <button class="btn" id="about-save" type="submit">Save about text</button>
+              </div>
+              <p class="editor-helper">Saving stores the text on the server right away.</p>
+            </form>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="dash-scrim" id="dash-scrim" aria-hidden="true"></div>
+
+  <dialog class="dash-dialog" id="confirm-dialog" aria-labelledby="confirm-title">
+    <div class="dash-dialog__body">
+      <span class="dash-dialog__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 7h14M10 7V5.5h4V7M7 7l.8 12h8.4L17 7M10 10.5v5M14 10.5v5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <h2 class="dash-dialog__title" id="confirm-title">Delete item?</h2>
+      <p class="dash-dialog__text" id="confirm-text">This item will be permanently removed.</p>
+    </div>
+    <div class="dash-dialog__actions">
+      <button class="btn btn--ghost" id="confirm-cancel" type="button">Cancel</button>
+      <button class="btn btn--danger" id="confirm-delete" type="button">Delete</button>
+    </div>
+  </dialog>
+
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+  <script src="/assets/js/dashboard.js" defer></script>
+</body>
+</html>

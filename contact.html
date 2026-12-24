@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrthoCare — Contact | Dr. Sadaqat Ali</title>
+  <meta name="description" content="Get in touch with Dr. Sadaqat Ali's orthopedic clinic or share a review of your care.">
+  <meta name="theme-color" content="#d8eee7">
+  <link rel="icon" href="assets/img/logo-run-man.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/fluid.css">
+</head>
+<body>
+  <main class="page p-contact" aria-label="Contact">
+    <div class="surface" aria-hidden="true"></div>
+
+    <div class="brand" aria-label="OrthoCare">
+      <img class="brand__logo" src="assets/img/logo-run-man.png" width="30" height="30" alt="">
+      <span class="brand__name">OrthoCare</span>
+    </div>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="about.html">About Doctor</a>
+      <a class="nav__link" href="cases.html">Patient Cases</a>
+      <a class="nav__link is-current" href="contact.html" aria-current="page">Contact</a>
+      <button class="nav__theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+</nav>
+
+    <header class="hero" aria-labelledby="contact-title">
+      <div class="badge badge--contact">
+        <img class="badge__icon" src="assets/img/icon-pulse.png" alt="">
+        <span class="badge__label">DR. SADAQAT ALI</span>
+      </div>
+      <h1 class="hero__title" id="contact-title">Contact</h1>
+      <p class="hero__lead">Get in touch or share a review of your care.</p>
+    </header>
+
+    <section class="phone-card" aria-labelledby="phone-title">
+      <h2 class="phone-card__title" id="phone-title">Phone number</h2>
+      <p class="phone-card__text"><!-- @begin:phone -->Clinic phone number to be added<!-- @end:phone --></p>
+    </section>
+
+    <section class="review-panel" aria-labelledby="review-title">
+      <h2 class="review-panel__title" id="review-title">Leave a review</h2>
+      <form class="review-form" id="review-form" novalidate>
+        <div class="field field--name">
+          <label class="field__label" for="review-name">Name</label>
+          <input class="field__control" id="review-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+        </div>
+        <div class="field field--email">
+          <label class="field__label" for="review-email">Email</label>
+          <input class="field__control" id="review-email" name="email" type="email" placeholder="Enter your email address" autocomplete="email" inputmode="email" required>
+        </div>
+        <div class="field field--message">
+          <label class="field__label" for="review-message">Message</label>
+          <textarea class="field__control" id="review-message" name="message" placeholder="Write your review here" required></textarea>
+        </div>
+        <button class="btn review-submit" type="submit">Submit review</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

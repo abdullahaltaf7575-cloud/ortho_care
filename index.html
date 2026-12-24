@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrthoCare — Dr. Sadaqat Ali | Orthopedic Surgeon</title>
+  <meta name="description" content="Dr. Sadaqat Ali, consultant orthopedic surgeon. Move better, live better — expert care for knee, spine and fracture conditions.">
+  <meta name="theme-color" content="#d8eee7">
+  <link rel="icon" href="assets/img/logo-run-man.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/fluid.css">
+</head>
+<body>
+  <main class="page p-home" aria-label="Home">
+    <div class="surface" aria-hidden="true"></div>
+
+    <div class="brand" aria-label="OrthoCare">
+      <img class="brand__logo" src="assets/img/logo-run-man.png" width="30" height="30" alt="">
+      <span class="brand__name">OrthoCare</span>
+    </div>
+
+    <nav class="nav nav--home" aria-label="Primary navigation">
+      <a class="nav__link is-current" href="index.html" aria-current="page">Home</a>
+      <a class="nav__link" href="about.html">About Doctor</a>
+      <a class="nav__link" href="cases.html">Patient Cases</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+      <a class="nav__admin" href="/admin" aria-label="Admin Login">
+        <svg class="nav__admin-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M7.5 10V7.5a4.5 4.5 0 0 1 9 0V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="10" rx="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="15" r="1.5" fill="currentColor"/></svg>
+        <span>Admin Login</span>
+      </a>
+      <button class="nav__theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero__bg" aria-hidden="true"></div>
+      <img class="home-hero__doctor" src="assets/img/doctor.png" width="217" height="242" alt="Dr. Sadaqat Ali smiling in dark medical scrubs">
+      <h1 class="home-hero__title" id="home-title">Move Better. Live Better.</h1>
+      <p class="home-hero__lead">Your bones and joints deserve the right care. From everyday joint pain to complex orthopedic conditions, we're here to help you get back to the life you love.</p>
+
+      <div class="treats" role="group" aria-label="Treatment areas">
+        <a class="treat treat--knee" href="knee-treatment.html" aria-label="Open Knee Treatment">
+          <img class="treat__icon" src="assets/img/icon-knee.png" alt="">
+          <span class="treat__label">Knee<br>Treatment</span>
+        </a>
+        <a class="treat treat--spine" href="spine-treatment.html" aria-label="Open Spine Treatment">
+          <img class="treat__icon" src="assets/img/icon-spine.png" alt="">
+          <span class="treat__label">Spine<br>Treatment</span>
+        </a>
+        <a class="treat treat--fracture" href="fracture-care.html" aria-label="Open Fracture Care">
+          <img class="treat__icon" src="assets/img/icon-fracture.png" alt="">
+          <span class="treat__label">Fracture<br>Care</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="stories" aria-labelledby="stories-title">
+      <h2 class="stories__title" id="stories-title">Patients Stories</h2>
+      <!-- @begin:stories -->
+      <p class="stories__empty">No patient stories published yet.</p>
+      <!-- @end:stories -->
+    </section>
+
+    <!-- @begin:reviews -->
+    <!-- @end:reviews -->
+
+    <footer class="home-footer" aria-label="Your health, our priority">
+      <p class="home-footer__title">Your Health, Our Priority</p>
+      <p class="home-footer__text">Let's take the next step towards a pain-free life together.</p>
+      <img class="home-footer__doc" src="assets/img/icon-doctor.png" alt="" width="18" height="18">
+      <p class="home-footer__feat home-footer__feat--1">Expert Care</p>
+      <img class="home-footer__div" src="assets/img/icon-divider.png" alt="" width="20" height="42">
+      <img class="home-footer__rec" src="assets/img/icon-recovery.png" alt="" width="23" height="18">
+      <p class="home-footer__feat home-footer__feat--2">Quick Recovery</p>
+    </footer>
+  </main>
+
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
